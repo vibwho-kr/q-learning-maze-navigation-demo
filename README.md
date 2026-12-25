@@ -12,7 +12,7 @@ pip install pygame
 python maze_q_learning.py
 ```
 
-On Windows, you can get square window corners by uncommenting the "FORCE SQUARE CORNERS" section.
+On Windows, you can get square window corners by uncommenting the "FORCE SQUARE CORNERS" section. (you will need the ctypes library for this)
 
 ## How it works
 **The bot can sense:**
