@@ -1,3 +1,5 @@
+![How the program looks](./example_img.png)
+
 # Q-Learning Maze Bot
 
 A program where a simulated bot learns to find its way to a goal in randomly generated 8x8 mazes, using Q-learning.
