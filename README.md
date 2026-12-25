@@ -33,3 +33,7 @@ Each attempt (episode) allows up to 150 steps. A new random map is generated eve
 | Learning (`alpha = 0.2`), episodes 18,100 to 20,000 | 83.9% |
 
 Learning was still on during measurement, with 10% of moves random. The results show that the bot learns behaviour that helps across changing maps.
+
+Here's a graph of the success rates (out of the past 100 runs) when plotted against the episode count:
+
+![graph](./successrates.png)
