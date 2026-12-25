@@ -35,6 +35,6 @@ Each attempt (episode) allows up to 150 steps. A new random map is generated eve
 Learning was still on during measurement, with 10% of moves random. The results show that the bot learns behaviour that helps across changing maps.
 Here's a graph of the bot's success rate over its first 1,000 episodes:
 
-![Success rate over 1,000 episodes](./successrates.png)
+![Success rate over 1,000 episodes](./successgraph.png)
 
 *Success rate over the previous 100 episodes, from a single training run (episode axis on a log scale). It rises from about 46% at episode 100 to 90% at episode 1,000, with some dips along the way. The dashed line shows the no-learning average of about 25%.*
